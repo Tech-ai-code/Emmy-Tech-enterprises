@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmmyTech Enterprise | AI-Powered Business Solutions</title>
+    <meta name="description" content="Premium enterprise solutions with AI integration. Transform your business with EmmyTech's cutting-edge technology.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/ai.css">
+    <link rel="stylesheet" href="assets/css/enterprise.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-toggle">
+        <button id="theme-switcher" class="theme-btn">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-icon">⚡</div>
+                <h1>EmmyTech</h1>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" class="logo-link">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">EmmyTech</span>
+                </a>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#dashboard" class="nav-link">Dashboard</a>
+                <a href="#ai-assistant" class="nav-link">AI Assistant</a>
+                <a href="#crm" class="nav-link">CRM</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#admin" class="nav-link admin-only">Admin</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="btn-primary" id="whatsapp-contact">
+                    <span>Contact Support</span>
+                </button>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Home Section -->
+<section id="home" class="page-section active">
+    <div class="hero-section">
+        <div class="video-background">
+            <video autoplay muted loop playsinline id="hero-video">
+                <source src="https://cdn.pixabay.com/video/2023/02/28/160456-807204017_large.mp4" type="video/mp4">
+                <!-- Fallback image if video doesn't load -->
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='800' viewBox='0 0 1200 800'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100%25' height='100%25' fill='url(%23grad)'/%3E%3C/svg%3E" alt="AI Technology Background">
+            </video>
+            <div class="video-fallback"></div>
+        </div>
+        <div class="particles-background" id="particles-bg"></div>
+        <div class="video-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="gradient-text">AI-Powered</span> Enterprise Solutions
+                </h1>
+                <p class="hero-subtitle">
+                    Transform your business with cutting-edge technology, premium analytics, and intelligent automation. Experience the future of enterprise innovation.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-hero-primary" id="explore-services">
+                        <span>Explore Services</span>
+                        <div class="btn-sparkle">✨</div>
+                    </button>
+                    <button class="btn-hero-secondary" id="demo-request">
+                        <span>Request Demo</span>
+                        <div class="btn-sparkle">🚀</div>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">99.8%</div>
+                        <div class="stat-label">Uptime</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">1,247+</div>
+                        <div class="stat-label">Clients</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="ai-orb">
+                    <div class="orb-core"></div>
+                    <div class="orb-ring orb-ring-1"></div>
+                    <div class="orb-ring orb-ring-2"></div>
+                    <div class="orb-ring orb-ring-3"></div>
+                </div>
+                <div class="floating-cards">
+                    <div class="card card-1">
+                        <div class="card-icon">📊</div>
+                        <h3>Analytics</h3>
+                        <p>Real-time insights</p>
+                    </div>
+                    <div class="card card-2">
+                        <div class="card-icon">🤖</div>
+                        <h3>AI Integration</h3>
+                        <p>Smart automation</p>
+                    </div>
+                    <div class="card card-3">
+                        <div class="card-icon">⚡</div>
+                        <h3>Automation</h3>
+                        <p>Workflow optimization</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Video Controls -->
+        <div class="video-controls">
+            <button id="video-mute" class="control-btn">
+                <span class="mute-icon">🔇</span>
+            </button>
+            <button id="video-pause" class="control-btn">
+                <span class="pause-icon">⏸️</span>
+            </button>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose EmmyTech Enterprise?</h2>
+                <p>Premium solutions for forward-thinking businesses</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Scalable Architecture</h3>
+                    <p>Grow without limits with our enterprise-grade infrastructure designed for expansion.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Enterprise Security</h3>
+                    <p>Military-grade encryption and compliance with international security standards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Advanced Analytics</h3>
+                    <p>Deep insights with predictive analytics and real-time business intelligence.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Global Infrastructure</h3>
+                    <p>Multi-region deployment with 99.9% uptime guarantee and 24/7 monitoring.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="page-section">
+            <div class="dashboard-header">
+                <div class="container">
+                    <h1>Enterprise Dashboard</h1>
+                    <p>Real-time analytics and business intelligence</p>
+                </div>
+            </div>
+            <div class="dashboard-content">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon revenue">💰</div>
+                            <div class="stat-info">
+                                <h3>$2.4M</h3>
+                                <p>Quarterly Revenue</p>
+                                <span class="stat-trend positive">+12.5%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon clients">👥</div>
+                            <div class="stat-info">
+                                <h3>1,247</h3>
+                                <p>Active Clients</p>
+                                <span class="stat-trend positive">+8.3%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon projects">📁</div>
+                            <div class="stat-info">
+                                <h3>84</h3>
+                                <p>Active Projects</p>
+                                <span class="stat-trend positive">+5.2%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon performance">⚡</div>
+                            <div class="stat-info">
+                                <h3>99.8%</h3>
+                                <p>System Uptime</p>
+                                <span class="stat-trend neutral">±0.0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid">
+                        <div class="chart-container">
+                            <div class="chart-header">
+                                <h3>Revenue Analytics</h3>
+                                <select class="chart-filter">
+                                    <option>Last 7 Days</option>
+                                    <option>Last 30 Days</option>
+                                    <option selected>Last 90 Days</option>
+                                </select>
+                            </div>
+                            <div class="chart-placeholder">
+                                <canvas id="revenue-chart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-container">
+                            <div class="chart-header">
+                                <h3>Client Growth</h3>
+                                <select class="chart-filter">
+                                    <option>Last 7 Days</option>
+                                    <option>Last 30 Days</option>
+                                    <option selected>Last 90 Days</option>
+                                </select>
+                            </div>
+                            <div class="chart-placeholder">
+                                <canvas id="clients-chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="recent-activity">
+                        <h3>Recent Activity</h3>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon">✅</div>
+                                <div class="activity-content">
+                                    <p><strong>GlobalTech Inc.</strong> upgraded to Enterprise Plan</p>
+                                    <span class="activity-time">2 hours ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">📊</div>
+                                <div class="activity-content">
+                                    <p>Monthly performance report generated</p>
+                                    <span class="activity-time">5 hours ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">👥</div>
+                                <div class="activity-content">
+                                    <p><strong>Innovate Solutions</strong> signed up for demo</p>
+                                    <span class="activity-time">Yesterday</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Assistant Section -->
+        <section id="ai-assistant" class="page-section">
+            <div class="ai-container">
+                <div class="ai-header">
+                    <h1>EmmyTech AI Assistant</h1>
+                    <p>Get instant answers about our services, pricing, and capabilities</p>
+                </div>
+                
+                <div class="ai-chat-container">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message ai-message">
+                            <div class="message-avatar">AI</div>
+                            <div class="message-content">
+                                <p>Hello! I'm the EmmyTech AI Assistant. How can I help you today? You can ask me about our services, pricing, portfolio, or contact information.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="chat-input-container">
+                        <div class="typing-indicator" id="typing-indicator">
+                            <span>AI is typing</span>
+                            <div class="typing-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                        <div class="chat-input-wrapper">
+                            <input type="text" id="chat-input" placeholder="Ask me about EmmyTech services..." autocomplete="off">
+                            <button id="send-message" class="send-btn">
+                                <span>Send</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CRM Section -->
+        <section id="crm" class="page-section">
+            <div class="crm-header">
+                <div class="container">
+                    <h1>Client Management</h1>
+                    <p>Manage your client relationships and interactions</p>
+                </div>
+            </div>
+            <div class="crm-content">
+                <div class="container">
+                    <div class="crm-toolbar">
+                        <div class="search-box">
+                            <input type="text" placeholder="Search clients...">
+                            <button class="search-btn">🔍</button>
+                        </div>
+                        <button class="btn-primary" id="add-client">
+                            + Add New Client
+                        </button>
+                    </div>
+
+                    <div class="clients-grid">
+                        <div class="client-card">
+                            <div class="client-header">
+                                <div class="client-avatar">GT</div>
+                                <div class="client-info">
+                                    <h3>GlobalTech Inc.</h3>
+                                    <span class="client-status enterprise">Enterprise</span>
+                                </div>
+                            </div>
+                            <div class="client-details">
+                                <p><strong>Contact:</strong> Sarah Johnson</p>
+                                <p><strong>Email:</strong> sarah@globaltech.com</p>
+                                <p><strong>Since:</strong> Jan 2023</p>
+                            </div>
+                            <div class="client-actions">
+                                <button class="btn-outline">View Profile</button>
+                                <button class="btn-primary">Message</button>
+                            </div>
+                        </div>
+
+                        <div class="client-card">
+                            <div class="client-header">
+                                <div class="client-avatar">IS</div>
+                                <div class="client-info">
+                                    <h3>Innovate Solutions</h3>
+                                    <span class="client-status premium">Premium</span>
+                                </div>
+                            </div>
+                            <div class="client-details">
+                                <p><strong>Contact:</strong> Michael Chen</p>
+                                <p><strong>Email:</strong> michael@innovatesolutions.com</p>
+                                <p><strong>Since:</strong> Mar 2023</p>
+                            </div>
+                            <div class="client-actions">
+                                <button class="btn-outline">View Profile</button>
+                                <button class="btn-primary">Message</button>
+                            </div>
+                        </div>
+
+                        <div class="client-card">
+                            <div class="client-header">
+                                <div class="client-avatar">ND</div>
+                                <div class="client-info">
+                                    <h3>Next Dynamics</h3>
+                                    <span class="client-status enterprise">Enterprise</span>
+                                </div>
+                            </div>
+                            <div class="client-details">
+                                <p><strong>Contact:</strong> Elena Rodriguez</p>
+                                <p><strong>Email:</strong> elena@nextdynamics.com</p>
+                                <p><strong>Since:</strong> Nov 2022</p>
+                            </div>
+                            <div class="client-actions">
+                                <button class="btn-outline">View Profile</button>
+                                <button class="btn-primary">Message</button>
+                            </div>
+                        </div>
+
+                        <div class="client-card">
+                            <div class="client-header">
+                                <div class="client-avatar">VS</div>
+                                <div class="client-info">
+                                    <h3>Vision Systems</h3>
+                                    <span class="client-status standard">Standard</span>
+                                </div>
+                            </div>
+                            <div class="client-details">
+                                <p><strong>Contact:</strong> David Wilson</p>
+                                <p><strong>Email:</strong> david@visionsystems.com</p>
+                                <p><strong>Since:</strong> Feb 2023</p>
+                            </div>
+                            <div class="client-actions">
+                                <button class="btn-outline">View Profile</button>
+                                <button class="btn-primary">Message</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="page-section">
+            <div class="services-header">
+                <div class="container">
+                    <h1>Enterprise Services</h1>
+                    <p>Premium solutions tailored to your business needs</p>
+                </div>
+            </div>
+            <div class="services-content">
+                <div class="container">
+                    <div class="pricing-tabs">
+                        <button class="tab-btn active" data-tab="enterprise">Enterprise</button>
+                        <button class="tab-btn" data-tab="premium">Premium</button>
+                        <button class="tab-btn" data-tab="standard">Standard</button>
+                    </div>
+
+                    <div class="pricing-cards">
+                        <div class="pricing-card featured" data-plan="enterprise">
+                            <div class="pricing-header">
+                                <h3>Enterprise Suite</h3>
+                                <div class="price">
+                                    <span class="currency">$</span>
+                                    <span class="amount">2,750</span>
+                                    <span class="period">/month</span>
+                                </div>
+                                <p>Complete enterprise transformation</p>
+                            </div>
+                            <div class="pricing-features">
+                                <ul>
+                                    <li>✓ Unlimited AI Integrations</li>
+                                    <li>✓ 24/7 Premium Support</li>
+                                    <li>✓ Custom Development</li>
+                                    <li>✓ Advanced Analytics Dashboard</li>
+                                    <li>✓ Dedicated Account Manager</li>
+                                    <li>✓ SLA 99.9% Uptime</li>
+                                    <li>✓ Multi-region Deployment</li>
+                                    <li>✓ Security Audit & Compliance</li>
+                                </ul>
+                            </div>
+                            <button class="btn-primary full-width">Get Started</button>
+                        </div>
+
+                        <div class="pricing-card" data-plan="premium">
+                            <div class="pricing-header">
+                                <h3>Premium Plan</h3>
+                                <div class="price">
+                                    <span class="currency">$</span>
+                                    <span class="amount">1,250</span>
+                                    <span class="period">/month</span>
+                                </div>
+                                <p>Advanced business solutions</p>
+                            </div>
+                            <div class="pricing-features">
+                                <ul>
+                                    <li>✓ Up to 5 AI Integrations</li>
+                                    <li>✓ Business Hours Support</li>
+                                    <li>✓ Standard Analytics</li>
+                                    <li>✓ Custom Branding</li>
+                                    <li>✓ API Access</li>
+                                    <li>✓ SLA 99.5% Uptime</li>
+                                    <li>✓ Single Region Deployment</li>
+                                </ul>
+                            </div>
+                            <button class="btn-outline full-width">Select Plan</button>
+                        </div>
+
+                        <div class="pricing-card" data-plan="standard">
+                            <div class="pricing-header">
+                                <h3>Standard Plan</h3>
+                                <div class="price">
+                                    <span class="currency">$</span>
+                                    <span class="amount">499</span>
+                                    <span class="period">/month</span>
+                                </div>
+                                <p>Essential business tools</p>
+                            </div>
+                            <div class="pricing-features">
+                                <ul>
+                                    <li>✓ Up to 2 AI Integrations</li>
+                                    <li>✓ Email Support</li>
+                                    <li>✓ Basic Analytics</li>
+                                    <li>✓ Standard Templates</li>
+                                    <li>✓ Limited API Access</li>
+                                    <li>✓ Shared Infrastructure</li>
+                                </ul>
+                            </div>
+                            <button class="btn-outline full-width">Select Plan</button>
+                        </div>
+                    </div>
+
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">🤖</div>
+                            <h3>AI Integration</h3>
+                            <p>Seamlessly integrate cutting-edge AI capabilities into your existing workflows and systems.</p>
+                            <ul>
+                                <li>Custom AI Model Training</li>
+                                <li>Natural Language Processing</li>
+                                <li>Predictive Analytics</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">📊</div>
+                            <h3>Business Intelligence</h3>
+                            <p>Transform raw data into actionable insights with our advanced analytics platform.</p>
+                            <ul>
+                                <li>Real-time Dashboards</li>
+                                <li>Predictive Modeling</li>
+                                <li>Custom Reporting</li>
+                            </ul>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">⚡</div>
+                            <h3>Process Automation</h3>
+                            <p>Automate repetitive tasks and streamline operations with intelligent workflow systems.</p>
+                            <ul>
+                                <li>Workflow Automation</li>
+                                <li>API Integration</li>
+                                <li>Custom Scripting</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="page-section">
+            <div class="portfolio-header">
+                <div class="container">
+                    <h1>Portfolio Showcase</h1>
+                    <p>Discover our successful enterprise implementations</p>
+                </div>
+            </div>
+            <div class="portfolio-content">
+                <div class="container">
+                    <div class="portfolio-filters">
+                        <button class="filter-btn active" data-filter="all">All Projects</button>
+                        <button class="filter-btn" data-filter="ai">AI Solutions</button>
+                        <button class="filter-btn" data-filter="analytics">Analytics</button>
+                        <button class="filter-btn" data-filter="automation">Automation</button>
+                    </div>
+
+                    <div class="portfolio-grid">
+                        <div class="portfolio-item" data-category="ai">
+                            <div class="portfolio-image">
+                                <div class="image-placeholder">AI Implementation</div>
+                                <div class="portfolio-overlay">
+                                    <h3>GlobalTech AI Transformation</h3>
+                                    <p>Complete AI integration for enterprise workflow optimization</p>
+                                    <button class="btn-outline">View Case Study</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-item" data-category="analytics">
+                            <div class="portfolio-image">
+                                <div class="image-placeholder">Analytics Dashboard</div>
+                                <div class="portfolio-overlay">
+                                    <h3>Financial Analytics Platform</h3>
+                                    <p>Real-time business intelligence for financial services</p>
+                                    <button class="btn-outline">View Case Study</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-item" data-category="automation">
+                            <div class="portfolio-image">
+                                <div class="image-placeholder">Automation System</div>
+                                <div class="portfolio-overlay">
+                                    <h3>Manufacturing Process Automation</h3>
+                                    <p>Streamlined production with intelligent automation</p>
+                                    <button class="btn-outline">View Case Study</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-item" data-category="ai">
+                            <div class="portfolio-image">
+                                <div class="image-placeholder">AI Chatbot</div>
+                                <div class="portfolio-overlay">
+                                    <h3>Customer Service AI Assistant</h3>
+                                    <p>Intelligent chatbot for 24/7 customer support</p>
+                                    <button class="btn-outline">View Case Study</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-item" data-category="analytics">
+                            <div class="portfolio-image">
+                                <div class="image-placeholder">Data Visualization</div>
+                                <div class="portfolio-overlay">
+                                    <h3>Healthcare Analytics Suite</h3>
+                                    <p>Advanced data visualization for medical research</p>
+                                    <button class="btn-outline">View Case Study</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-item" data-category="automation">
+                            <div class="portfolio-image">
+                                <div class="image-placeholder">Workflow System</div>
+                                <div class="portfolio-overlay">
+                                    <h3>Enterprise Workflow Automation</h3>
+                                    <p>Custom workflow solutions for large organizations</p>
+                                    <button class="btn-outline">View Case Study</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="page-section">
+            <div class="contact-header">
+                <div class="container">
+                    <h1>Contact Us</h1>
+                    <p>Get in touch with our enterprise solutions team</p>
+                </div>
+            </div>
+            <div class="contact-content">
+                <div class="container">
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <h2>Let's Transform Your Business</h2>
+                            <p>Ready to take your enterprise to the next level? Our team of experts is here to help you implement cutting-edge solutions.</p>
+                            
+                            <div class="contact-methods">
+                                <div class="contact-method">
+                                    <div class="method-icon">📧</div>
+                                    <div class="method-info">
+                                        <h3>Email</h3>
+                                        <p>akandeemmanuel017@gmail.com</p>
+                                    </div>
+                                </div>
+                                <div class="contact-method">
+                                    <div class="method-icon">📱</div>
+                                    <div class="method-info">
+                                        <h3>Phone/WhatsApp</h3>
+                                        <p>+2349054580216</p>
+                                    </div>
+                                </div>
+                                <div class="contact-method">
+                                    <div class="method-icon">🕒</div>
+                                    <div class="method-info">
+                                        <h3>Business Hours</h3>
+                                        <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="whatsapp-cta">
+                                <button class="btn-whatsapp" id="whatsapp-direct">
+                                    <span>💬 Message on WhatsApp</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="contact-form">
+                            <form id="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Full Name</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="company">Company</label>
+                                    <input type="text" id="company" name="company" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="service">Service Interest</label>
+                                    <select id="service" name="service" required>
+                                        <option value="">Select a service</option>
+                                        <option value="ai">AI Integration</option>
+                                        <option value="analytics">Business Intelligence</option>
+                                        <option value="automation">Process Automation</option>
+                                        <option value="enterprise">Enterprise Suite</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" name="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn-primary full-width">
+                                    Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Section -->
+        <section id="admin" class="page-section">
+            <div class="admin-header">
+                <div class="container">
+                    <h1>Admin Panel</h1>
+                    <p>System management and configuration</p>
+                </div>
+            </div>
+            <div class="admin-content">
+                <div class="container">
+                    <div class="admin-grid">
+                        <div class="admin-card">
+                            <div class="admin-card-header">
+                                <h3>System Overview</h3>
+                            </div>
+                            <div class="admin-card-content">
+                                <div class="system-stats">
+                                    <div class="system-stat">
+                                        <span class="stat-label">Active Users</span>
+                                        <span class="stat-value">1,247</span>
+                                    </div>
+                                    <div class="system-stat">
+                                        <span class="stat-label">Storage Used</span>
+                                        <span class="stat-value">2.4TB / 5TB</span>
+                                    </div>
+                                    <div class="system-stat">
+                                        <span class="stat-label">API Requests</span>
+                                        <span class="stat-value">24.5M</span>
+                                    </div>
+                                    <div class="system-stat">
+                                        <span class="stat-label">Uptime</span>
+                                        <span class="stat-value">99.8%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="admin-card">
+                            <div class="admin-card-header">
+                                <h3>Quick Actions</h3>
+                            </div>
+                            <div class="admin-card-content">
+                                <div class="action-buttons">
+                                    <button class="btn-admin">Manage Users</button>
+                                    <button class="btn-admin">System Settings</button>
+                                    <button class="btn-admin">Billing & Invoices</button>
+                                    <button class="btn-admin">API Configuration</button>
+                                    <button class="btn-admin">Security Settings</button>
+                                    <button class="btn-admin">Backup & Restore</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="admin-card">
+                            <div class="admin-card-header">
+                                <h3>Recent Activity</h3>
+                            </div>
+                            <div class="admin-card-content">
+                                <div class="admin-activity">
+                                    <div class="activity-item">
+                                        <div class="activity-details">
+                                            <p>New user registration: <strong>TechCorp Ltd.</strong></p>
+                                            <span class="activity-time">10 minutes ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-details">
+                                            <p>System backup completed successfully</p>
+                                            <span class="activity-time">2 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="activity-item">
+                                        <div class="activity-details">
+                                            <p>API rate limit increased for <strong>GlobalTech Inc.</strong></p>
+                                            <span class="activity-time">5 hours ago</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">EmmyTech</span>
+                    </div>
+                    <p>Premium enterprise solutions powered by cutting-edge AI technology.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services">AI Integration</a></li>
+                        <li><a href="#services">Business Intelligence</a></li>
+                        <li><a href="#services">Process Automation</a></li>
+                        <li><a href="#services">Enterprise Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#home">About Us</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#admin">Admin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 EmmyTech Enterprise. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/ai-simulator.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+</body>
+</html>
